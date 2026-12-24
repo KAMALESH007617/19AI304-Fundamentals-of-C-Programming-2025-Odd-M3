@@ -28,7 +28,29 @@ To formulate a C program to convert a decimal number into its binary equivalent 
 ### Step 8: 
    Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    int n, bin = 0, rem, place = 1;
+
+    scanf("%d", &n);
+
+    while (n > 0)
+    {
+        rem = n % 2;
+        bin = bin + rem * place;
+        n = n / 2;
+        place = place * 10;
+    }
+
+    printf("%d", bin);
+
+    return 0;
+}
 # Output:
+<img width="1290" height="864" alt="Screenshot 2026-12-24 130639" src="https://github.com/user-attachments/assets/66115536-1cc9-43de-aee5-65f25c26aa36" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
